@@ -1,0 +1,13 @@
+# Local build artifacts
+*.tar.gz
+*.img
+*.md5sums
+*.sha1sums
+*.build-log.txt
+*.config.tar.bz2
+*.contents
+*.packages
+
+# OS
+.DS_Store
+Thumbs.db
